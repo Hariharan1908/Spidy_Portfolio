@@ -45,7 +45,7 @@ export default function Contact() {
       setForm({ name: '', email: '', message: '' });
     } catch (err) {
       console.error('Email Error:', err);
-      setError('Failed to send message. Please try again.');
+      setError('Failed to send message (or) Please contact me directly at harishps1219@gmail.com');
     } finally {
       setLoading(false);
     }
